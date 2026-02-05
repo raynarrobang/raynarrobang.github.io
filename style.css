@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+    color: #44078a;
+}
+
+/* navigation bar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10%;      
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;         
+    background-color: white;
+    box-shadow: 0px 1px 10px rgba(128, 85, 174, 0.2);
+    z-index: 1000;
+    overflow: hidden;     
+}
+
+.navbar img {
+    height: 60px;         
+    width: auto;
+    object-fit: contain;
+    margin-top: -5px;     
+    transform: scale(1.5);  
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar li {
+    padding-left: 30px;
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: #44078a;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar li a:hover {
+    color: #eb1563;
+}
+
+/* about me section */
+
+.about { 
+    display: flex;         
+    flex-direction: row;   
+    align-items: center;   
+    justify-content: center; 
+    gap: 50px;             
+    padding: 100px 10%;     
+    background: linear-gradient(to bottom, #f3ebfa, #ffffff); 
+    font-size: 1.2rem;
+}
+
+.about h1 {
+    color: #8055AE;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.about p {
+    line-height: 1.6;
+    max-width: 600px;
+    text-align: justify;
+}
+
+#photo img {
+    max-width: 300px;    
+    width: 100%;          
+    height: auto;
+    border-radius: 10px;   
+}
+
+.description {
+    flex: 1;               
+    text-align: left;      
+}
+
+.description h1 {
+    margin-bottom: 15px;  
+}
+
+/* projects section */
+
+#projects {
+    padding: 0px 0px;
+    text-align: center;
+}
+
+#projects h1 {
+    margin-bottom: 60px;
+    font-size: 3rem;
+    color: #44078a;
+}
+
+
+.project-block {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 50px;
+    min-height: 400px;
+    border-bottom: 1px solid rgba(128, 85, 174, 0.1);
+}
+
+
+.project-block:nth-child(even) {
+    background-color: #fcfaff;
+}
+
+.project-block.reverse {
+    flex-direction: row-reverse;
+}
+
+.project-content {
+    flex: 1;
+    text-align: left;
+}
+
+.project-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #8055AE;
+}
+
+.project-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+#view {
+    display: flex; 
+    justify-content: center; 
+    text-decoration: none; 
+    margin: 15px; 
+    font-weight: bold;
+    transition: color 0.3s ease; 
+}
+
+#view:hover {
+    color: #eb1563;       
+}
+
+.project-image {
+    flex: 2;
+}
+
+.project-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(68, 7, 138, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.project-image img:hover {
+    transform: scale(1.02);
+}
+
+.tech-text {
+    color: #eb1563;
+}
+
+/* skills section */
+
+#skills {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#skills h1 {
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+#tech{
+    color:#44078a;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;           
+    max-width: 900px;    
+    margin: 0 auto;
+}
+
+.skill-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease; 
+}
+
+.languages {
+    width: 90px;        
+    height: 90px;
+    margin-bottom: 15px;
+}
+
+.skill-item p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #44078a;
+    margin: 0;
+}
+
+.skill-item:hover {
+    transform: scale(1.2); 
+    cursor: pointer;
+}
+
+#softskills{
+    margin-top: 50px;
+}
+
+#softskills1{
+    font-size: 1.3rem;
+}
+
+/* footer */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 30px 10%;
+    background-color: rgba(128, 85, 174, 0.2);
+    border-top: 1px solid #f5f0fa;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column; 
+    gap: 5px;             
+}
+
+.footer-name {
+    color: #44078a;
+    font-weight: 700;
+    margin: 0px;             
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.footer-rights {
+    color: #44078a;
+    font-size: 0.75rem;
+    margin: 0px;             
+}
+
+.footer-email {
+    text-decoration: none;
+    color: #44078a;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+.footer-email:hover {
+    color: #eb1563;
+}
